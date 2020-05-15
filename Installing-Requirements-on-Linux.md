@@ -7,7 +7,7 @@
 
 ### 2. Run setup.py
 * In a terminal navigate to your BYOB folder (ex. `cd Desktop/byob-master/byob`)
-* Run "python setup.py"
+* Run `python setup.py`
 * Enter password if prompted (it may need to run in sudo mode to install Python packages depending on your configuration)
 
 ### 3. If you are still missing packages after running setup.py, manually install requirements.txt
