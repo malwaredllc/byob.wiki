@@ -5,11 +5,9 @@
  [Installing Requirements](https://github.com/malwaredllc/byob/wiki/Installing-Requirements-on-Windows-10)<br><br>
 
 ### Linux
- [Python Setup](https://github.com/malwaredllc/byob/wiki/Python-Setup-on-Linux)<br><br>
  [Installing Requirements](https://github.com/malwaredllc/byob/wiki/Installing-Requirements-on-Linux)<br><br>
 
 ### Mac OS
- [Python Setup](https://github.com/malwaredllc/byob/wiki/Python-Setup-on-Mac)<br><br>
  [Installing Requirements](https://github.com/malwaredllc/byob/wiki/Installing-Requirements-on-Mac)<br><br>
 
 ## Getting Started
