@@ -3,7 +3,7 @@
 * The syntax is `python server.py --host YourIp --port YourPort`<br><br>
 * A simple command to start the server would be `python server.py 192.168.1.1 --port 8080` where our external ip address is 192.168.1.1 and the port we wish to use is 8080<br>
 * You must use the **same port** to start the server and generate the payload
-
+* **TIP**: if your payloads aren't able to connect to your server, try running the server without specifying the `--host` argument (allowing it to default to 0.0.0.0)
 
 ### Arguments
 * `--help` Shows a help message and exits (ex. `python server.py 192.168.1.1 --port 8080`)
@@ -13,12 +13,6 @@
 * `--port` assigns a certain port to the server. Must be the same as the one used to create the payload (ex. `python server.py --host 192.168.1.1 --port 8080`)
 
 * `--database` SQLite database (ex. `python server.py --database YourDataBaseHere --host 192.168.1.1 --port 8080`)
-
-* `--imgur` assigns an imgur API key (ex. `python server.py --imgur APIKeyHere --host 192.168.1.1 --port 8080`)
-
-* `--pastebin` Assigns a pastebin API key (ex. `python server.py --pastebin APIKeyHere --host 192.168.1.1 --port 8080 --debug`)
-
-* `--ftp` Creates FTP connection (ex. `python server.py --ftp hostname username password --host 192.168.1.1 --port 8080`)
 
 * `--debug` additional logging (ex. `python server.py --debug --host 192.168.1.1 --port 8080`)
 
