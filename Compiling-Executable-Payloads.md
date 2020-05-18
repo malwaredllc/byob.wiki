@@ -25,5 +25,5 @@ If the executable doesn't compile or run properly, try running `client.py` with 
 
 For example, a common error on Windows is a dialog which says 'Failed to execute script' without any useful information about what went wrong). The `--debug` option is very useful in this case to see exactly what is going wrong.
 
-**Example: debugging**
+**Example**
 `python client.py 192.168.1.1 1337 --freeze --debug` will create an executable payload in the `/byob/dist/` folder which displays debugging output when executed.
