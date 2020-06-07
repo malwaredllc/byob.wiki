@@ -1,0 +1,1 @@
+Follow the [guide](https://buildyourownbotnet.com/guide) on the Build Your Own Botnet website. It includes installation and setup instructions, as well as usage information.
