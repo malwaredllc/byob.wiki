@@ -20,7 +20,7 @@
  [Using the Web GUI](https://github.com/malwaredllc/byob/wiki/Using-the-Web-GUI)
 
 ## Troubleshooting
- [Common Installation Issues](https://github.com/malwaredllc/byob/wiki/)
- [Common Windows Issues](https://github.com/malwaredllc/byob/wiki/)
- [Common Linux Issues](https://github.com/malwaredllc/byob/wiki/)
- [Common osX Issues](https://github.com/malwaredllc/byob/wiki/)
+ [Common Installation Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
+ [Common Windows Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
+ [Common Linux Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
+ [Common osX Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
