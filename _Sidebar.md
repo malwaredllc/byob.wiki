@@ -21,6 +21,6 @@
 
 ## Troubleshooting
  [Common Issues](https://github.com/malwaredllc/byob/wiki/Common-Issues)<br><br>
- [Common Windows Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
+ [Common Windows Issues](https://github.com/malwaredllc/byob/wiki/Common-Windows-Issues)<br><br>
  [Common Linux Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
  [Common osX Issues](https://github.com/malwaredllc/byob/wiki/)<br><br>
