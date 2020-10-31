@@ -15,9 +15,11 @@
  [Starting the Server](https://github.com/malwaredllc/byob/wiki/Starting-the-Server)<br><br>
  [Server Commands](https://github.com/malwaredllc/byob/wiki/Server-Commands)<br><br>
  [Compiling Executable Payloads](https://github.com/malwaredllc/byob/wiki/Compiling-Executable-Payloads)<br><br>
+ [Running the Console Application in a Docker container](https://github.com/malwaredllc/byob/wiki/Running-Console-Application-in-a-Docker-container)
 
 ## Web GUI
  [Using the Web GUI](https://github.com/malwaredllc/byob/wiki/Using-the-Web-GUI)
+ [Running the Web GUI in a Docker container](https://github.com/malwaredllc/byob/wiki/Running-Web-GUI-in-a-Docker-container)
 
 ## Troubleshooting
  [Common Issues](https://github.com/malwaredllc/byob/wiki/Common-Issues)<br><br>
