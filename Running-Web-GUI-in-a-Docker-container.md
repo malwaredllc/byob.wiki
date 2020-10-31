@@ -1,3 +1,5 @@
+[Original source](https://github.com/fiki574/DDT/blob/master/BuildYourOwnBotnet/Dockerfile_webgui)
+
 To be able to even run the Console Application inside a Docker container, you must first build a Docker image out of the provided source code. The following Dockerfile snippet does exactly that.
 
 ```Dockerfile
