@@ -25,7 +25,7 @@ To build the image with the Dockerfile snippet, run the following command in the
 docker build -t byob-cmd:latest .
 ```
 
-To run the built image as a container, simply type the following command:
+To run the built image as a container in the interactive mode, simply type the following command:
 ```Shell
 docker run -p 8080:8080 -ti byob-cmd:latest
 ```
