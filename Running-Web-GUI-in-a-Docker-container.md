@@ -26,6 +26,7 @@ ENTRYPOINT ["python3.6", "run.py"]
 The `git clone` in the second `RUN` is not a proper way of building Docker images from source code. Instead, you are advised to remove that line, remove the `git` package installation and add the upper snippet as `Dockerfile` to the appropriate root directory. This is optional step.
 
 **NOTE:**
+
 Cross-compilation within a container using this image is not supported.
 
 To build the image with the Dockerfile snippet, run the following command in the appropriate root directory containing the mentioned Dockerfile.
