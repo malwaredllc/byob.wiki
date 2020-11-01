@@ -38,7 +38,10 @@ To run the built image as a container in detached mode, simply type the followin
 docker run --name byob-web -d -p 5000:5000 -p 1337:1337 -p 1338:1338 -p 1339:1339 byob-web:latest
 ```
 
-Port `5000` serves the GUI. 
-C2 server is running on port `1337`. 
-Port `1338` serves modules. 
+Port `5000` serves the GUI.
+
+C2 server is running on port `1337`.
+
+Port `1338` serves modules.
+
 Port `1339` serves packages.
