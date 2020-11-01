@@ -19,6 +19,7 @@
 
 ## Web GUI
  [Using the Web GUI](https://github.com/malwaredllc/byob/wiki/Using-the-Web-GUI)
+
  [Running the Web GUI in a Docker container](https://github.com/malwaredllc/byob/wiki/Running-Web-GUI-in-a-Docker-container)
 
 ## Troubleshooting
