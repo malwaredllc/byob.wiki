@@ -26,7 +26,6 @@ ENTRYPOINT ["python3.6", "run.py"]
 The `git clone` in the second `RUN` is not a proper way of building Docker images from source code. Instead, you are advised to remove that line, remove the `git` package installation and add the upper snippet as `Dockerfile` to the appropriate root directory. This is optional step.
 
 **NOTE:**
-
 Cross-compilation within a container using this image is not supported.
 
 To build the image with the Dockerfile snippet, run the following command in the appropriate root directory containing the mentioned Dockerfile.
@@ -39,10 +38,4 @@ To run the built image as a container in detached mode, simply type the followin
 docker run --name byob-web -d -p 5000:5000 -p 1337:1337 -p 1338:1338 -p 1339:1339 byob-web:latest
 ```
 
-Port `5000` serves the GUI.
-
-C2 server is running on port `1337`.
-
-Port `1338` serves modules.
-
-Port `1339` serves packages.
+Port `5000` serves the GUI. C2 server is running on port `1337`. Port `1338` serves modules. Port `1339` serves packages.
